@@ -157,3 +157,21 @@ header p {
         repeating-linear-gradient(45deg, var(--orn-color) 0 1px, transparent 1px 5px) left bottom / 18px 18px no-repeat,
         repeating-linear-gradient(135deg, var(--orn-color) 0 1px, transparent 1px 5px) right bottom / 18px 18px no-repeat;
 }
+
+.home-link {
+    display: inline-block;
+    margin-bottom: 24px;
+    padding: 8px 14px;
+    border: 1px solid #e8dfcf;
+    border-radius: 6px;
+    color: #806b48;
+    background: #fffdf8;
+    font-size: 14px;
+    text-decoration: none;
+    transition: border-color 180ms ease, color 180ms ease;
+}
+
+.home-link:hover {
+    border-color: #cbb88f;
+    color: #634e31;
+}
